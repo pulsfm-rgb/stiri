@@ -1,0 +1,50 @@
+{
+  "schema": "puls-flux-stiri/1",
+  "data": "2026-12-20",
+  "generat_la": "2026-12-20T10:20:00+02:00",
+  "sursa_flux": "Muse - flux zilnic local Targoviste/Dambovita",
+  "stiri": [
+    {
+      "titlu": "Festivalul Calatorie la iesle, azi in Piata Revolutiei",
+      "rezumat": "Duminica, 20 decembrie, intre 13:00 si 18:00, Piata Revolutiei gazduieste festivalul de iarna Calatorie la iesle, cu colinde live si standuri interactive.",
+      "zona": "Targoviste",
+      "categorie": "eveniment",
+      "sursa": "aziintargoviste.ro",
+      "url": "https://aziintargoviste.ro/post/cele-mai-importante-evenimente-culturale-din-targoviste-20-decembrie-2026/",
+      "publicat_la": "2026-12-20",
+      "necesita_verificare": false
+    },
+    {
+      "titlu": "Daruri de la Mos Craciun in Oraselul din Piata Tricolorului",
+      "rezumat": "Azi, duminica, 20 decembrie, copiii primesc din nou daruri in Oraselul lui Mos Craciun. Inscrierile se fac la scena, de la ora 16:00.",
+      "zona": "Targoviste",
+      "categorie": "eveniment",
+      "sursa": "Observ News",
+      "url": "",
+      "publicat_la": "2026-12-19",
+      "necesita_verificare": false
+    },
+    {
+      "titlu": "Concert de colinde al Arhiepiscopiei Targovistei, live pe Facebook",
+      "rezumat": "Concertul extraordinar de colinde are loc azi la Sala Independenta si este transmis live pe pagina de Facebook a Arhiepiscopiei Targovistei, intre 18:00 si 19:30. Accesul in sala este pe baza de invitatie.",
+      "zona": "Targoviste",
+      "categorie": "eveniment",
+      "sursa": "dambovitapesurse.ro",
+      "url": "https://dambovitapesurse.ro/concertul-extraordinar-de-colinde-al-arhiepiscopiei-targovistei-va-fi-transmis-in-direct-pe-facebook-duminica-20-decembrie-2026/",
+      "publicat_la": "2026-12-14",
+      "necesita_verificare": false
+    },
+    {
+      "titlu": "Autobuzul lui Mos Craciun, gratuit pentru copii pana pe 24 decembrie",
+      "rezumat": "Copiii calatoresc gratuit cu Autobuzul lui Mos Craciun pe traseul 5, intre 09:00 si 21:00, cu plecari din ora in ora de la Dedeman si de la Complexul de Natatie, pana pe 24 decembrie.",
+      "zona": "Targoviste",
+      "categorie": "util",
+      "sursa": "ziardambovita.ro",
+      "url": "https://www.ziardambovita.ro/2026/12/17/circula-gratuit-pentru-copii-prin-targoviste-pana-pe-24-decembrie/",
+      "publicat_la": "2026-12-17",
+      "necesita_verificare": false
+    }
+  ],
+  "buletin_radio": "Stirile locale PULS FM. Azi, duminica, in Piata Revolutiei, intre orele 13 si 18, are loc festivalul Calatorie la iesle, cu colinde live. De la ora 16, in Oraselul lui Mos Craciun din Piata Tricolorului, inscrieri la scena pentru darurile celor mici. Seara, de la 18, concertul de colinde al Arhiepiscopiei Targovistei se transmite live pe Facebook. Iar Autobuzul lui Mos Craciun circula gratuit pentru copii pe traseul 5, pana pe 24 decembrie.",
+  "text_facebook": "Duminica plina in Targoviste: festivalul Calatorie la iesle in Piata Revolutiei, daruri de la Mos Craciun in Oraselul din Piata Tricolorului si concert de colinde live pe Facebook. Unde mergeti azi cu cei mici? PULS FM 94,7 - va place si se simte!"
+}
