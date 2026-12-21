@@ -1,50 +1,60 @@
 {
+  "buletin_radio": "Stirile locale PULS FM. Azi, intre orele 8 si 16, apa potabila este oprita pe strada Padurii, in cartierul Priseaca, pentru lucrari de modernizare. Atentie, soferi: luni intre 9:30 si 10:45 si marti intre 9:15 si 11, restrictii de circulatie in centru, pe Bulevardul Libertatii, pentru ceremonia de comemorare a Revolutiei. Vremea e calda pentru decembrie: 14 grade azi la Targoviste, cu ploi mai ales la noapte. Miercuri, de la ora 14, Consiliul Local se reuneste in sedinta ordinara. Iar la Pucioasa au fost receptionate lucrarile de punere in siguranta a barajului, investitie care protejeaza circa 170.000 de oameni din bazinul Ialomitei.",
+  "data": "2026-12-21",
+  "generat_la": "2026-12-21T07:19:00+02:00",
   "schema": "puls-flux-stiri/1",
-  "data": "2026-12-20",
-  "generat_la": "2026-12-20T10:20:00+02:00",
-  "sursa_flux": "Muse - flux zilnic local Targoviste/Dambovita",
   "stiri": [
     {
-      "titlu": "Festivalul Calatorie la iesle, azi in Piata Revolutiei",
-      "rezumat": "Duminica, 20 decembrie, intre 13:00 si 18:00, Piata Revolutiei gazduieste festivalul de iarna Calatorie la iesle, cu colinde live si standuri interactive.",
-      "zona": "Targoviste",
-      "categorie": "eveniment",
-      "sursa": "aziintargoviste.ro",
-      "url": "https://aziintargoviste.ro/post/cele-mai-importante-evenimente-culturale-din-targoviste-20-decembrie-2026/",
-      "publicat_la": "2026-12-20",
-      "necesita_verificare": false
-    },
-    {
-      "titlu": "Daruri de la Mos Craciun in Oraselul din Piata Tricolorului",
-      "rezumat": "Azi, duminica, 20 decembrie, copiii primesc din nou daruri in Oraselul lui Mos Craciun. Inscrierile se fac la scena, de la ora 16:00.",
-      "zona": "Targoviste",
-      "categorie": "eveniment",
-      "sursa": "Observ News",
-      "url": "",
-      "publicat_la": "2026-12-19",
-      "necesita_verificare": false
-    },
-    {
-      "titlu": "Concert de colinde al Arhiepiscopiei Targovistei, live pe Facebook",
-      "rezumat": "Concertul extraordinar de colinde are loc azi la Sala Independenta si este transmis live pe pagina de Facebook a Arhiepiscopiei Targovistei, intre 18:00 si 19:30. Accesul in sala este pe baza de invitatie.",
-      "zona": "Targoviste",
-      "categorie": "eveniment",
-      "sursa": "dambovitapesurse.ro",
-      "url": "https://dambovitapesurse.ro/concertul-extraordinar-de-colinde-al-arhiepiscopiei-targovistei-va-fi-transmis-in-direct-pe-facebook-duminica-20-decembrie-2026/",
-      "publicat_la": "2026-12-14",
-      "necesita_verificare": false
-    },
-    {
-      "titlu": "Autobuzul lui Mos Craciun, gratuit pentru copii pana pe 24 decembrie",
-      "rezumat": "Copiii calatoresc gratuit cu Autobuzul lui Mos Craciun pe traseul 5, intre 09:00 si 21:00, cu plecari din ora in ora de la Dedeman si de la Complexul de Natatie, pana pe 24 decembrie.",
-      "zona": "Targoviste",
       "categorie": "util",
-      "sursa": "ziardambovita.ro",
-      "url": "https://www.ziardambovita.ro/2026/12/17/circula-gratuit-pentru-copii-prin-targoviste-pana-pe-24-decembrie/",
+      "necesita_verificare": false,
+      "publicat_la": "2026-12-21",
+      "rezumat": "Luni, 21 decembrie, intre 08:00 si 16:00, apa potabila este intrerupta pe strada Padurii, in cartierul Priseaca, pentru lucrari de modernizare. La reluare, apa se foloseste pentru consum doar dupa limpezire si fierbere 10 minute.",
+      "sursa": "Gazeta Dambovitei",
+      "titlu": "Apa oprita azi pe strada Padurii, in cartierul Priseaca",
+      "url": "https://www.gazetadambovitei.ro/social/atentie-se-opreste-apa-in-cartier-priseaca/",
+      "zona": "Targoviste"
+    },
+    {
+      "categorie": "trafic",
+      "necesita_verificare": false,
       "publicat_la": "2026-12-17",
-      "necesita_verificare": false
+      "rezumat": "Luni, intre 09:30 si 10:45, si marti, intre 09:15 si 11:00, circulatia este restrictionata in zona centrala, pe Bulevardul Libertatii, pentru ceremonia de comemorare a Revolutiei din 1989, din Piata Mihai Viteazul.",
+      "sursa": "Observ News",
+      "titlu": "Restrictii de circulatie in centru, luni si marti",
+      "url": "https://www.observnews.ro/targoviste-se-pregateste-sa-comemoreze-36-de-ani-de-la-revolutia-din-decembrie-1989-ceremonie-militara-si-religioasa-in-piata-mihai-viteazul-atentie-soferi-vor-fi-restrictii-de-circulatie/",
+      "zona": "Targoviste"
+    },
+    {
+      "categorie": "meteo",
+      "necesita_verificare": false,
+      "publicat_la": "2026-12-21",
+      "rezumat": "Luni, la Targoviste, maxima ajunge la 14 grade, cu cer variabil si perioade insorite dimineata. Spre seara se innoreaza, iar ploile sunt asteptate mai ales in cursul noptii.",
+      "sursa": "Gazeta Dambovitei",
+      "titlu": "Vreme calda pentru decembrie: 14 grade azi la Targoviste",
+      "url": "https://www.gazetadambovitei.ro/meteo/vreme-mai-calda-decat-normalul-perioadei-la-inceput-de-saptamana-in-dambovita-ploile-sunt-asteptate-in-cursul-noptii/",
+      "zona": "Targoviste"
+    },
+    {
+      "categorie": "administratie",
+      "necesita_verificare": false,
+      "publicat_la": "2026-12-18",
+      "rezumat": "Consiliul Local Municipal Targoviste se reuneste miercuri, 23 decembrie, de la ora 14:00. Pe ordinea de zi sunt masuri fiscal-bugetare, ajutoare sociale pentru 2027 si autorizatii locale pentru jocuri de noroc.",
+      "sursa": "dambovitapesurse.ro",
+      "titlu": "Consiliul Local Targoviste se reuneste miercuri, 23 decembrie",
+      "url": "https://dambovitapesurse.ro/ordinea-de-zi-a-sedintei-ordinare-a-clm-targoviste-din-data-de-23-decembrie-2026/",
+      "zona": "Targoviste"
+    },
+    {
+      "categorie": "administratie",
+      "necesita_verificare": false,
+      "publicat_la": "2026-12-19",
+      "rezumat": "Lucrarile de punere in siguranta a Barajului Pucioasa au fost receptionate. Investitia, finantata european si de la bugetul de stat, protejeaza de inundatii circa 170.000 de oameni din bazinul Ialomitei.",
+      "sursa": "Muntenia Online",
+      "titlu": "Barajul Pucioasa, pus in siguranta: receptia lucrarilor",
+      "url": "https://www.munteniaonline.ro/corneliu-stefan-despre-receptia-lucrarilor-la-barajul-pucioasa-este-prima-investitie-de-acest-fel-finalizata-in-romania-chiar-aici-in-dambovita/",
+      "zona": "imprejurimi"
     }
   ],
-  "buletin_radio": "Stirile locale PULS FM. Azi, duminica, in Piata Revolutiei, intre orele 13 si 18, are loc festivalul Calatorie la iesle, cu colinde live. De la ora 16, in Oraselul lui Mos Craciun din Piata Tricolorului, inscrieri la scena pentru darurile celor mici. Seara, de la 18, concertul de colinde al Arhiepiscopiei Targovistei se transmite live pe Facebook. Iar Autobuzul lui Mos Craciun circula gratuit pentru copii pe traseul 5, pana pe 24 decembrie.",
-  "text_facebook": "Duminica plina in Targoviste: festivalul Calatorie la iesle in Piata Revolutiei, daruri de la Mos Craciun in Oraselul din Piata Tricolorului si concert de colinde live pe Facebook. Unde mergeti azi cu cei mici? PULS FM 94,7 - va place si se simte!"
+  "sursa_flux": "Muse - flux zilnic local Targoviste/Dambovita",
+  "text_facebook": "Luni la Targoviste: apa oprita in Priseaca, pe strada Padurii, intre 08:00 si 16:00, restrictii de circulatie in centru intre 09:30 si 10:45 si o zi calda pentru decembrie, cu 14 grade. Voi cum incepeti saptamana? PULS FM 94,7 - va place si se simte!"
 }
