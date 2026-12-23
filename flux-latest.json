@@ -1,60 +1,60 @@
 {
-  "buletin_radio": "Stirile locale PULS FM. Azi, intre orele 8 si 16, apa potabila este oprita pe strada Padurii, in cartierul Priseaca, pentru lucrari de modernizare. Atentie, soferi: luni intre 9:30 si 10:45 si marti intre 9:15 si 11, restrictii de circulatie in centru, pe Bulevardul Libertatii, pentru ceremonia de comemorare a Revolutiei. Vremea e calda pentru decembrie: 14 grade azi la Targoviste, cu ploi mai ales la noapte. Miercuri, de la ora 14, Consiliul Local se reuneste in sedinta ordinara. Iar la Pucioasa au fost receptionate lucrarile de punere in siguranta a barajului, investitie care protejeaza circa 170.000 de oameni din bazinul Ialomitei.",
-  "data": "2026-12-21",
-  "generat_la": "2026-12-21T07:19:00+02:00",
   "schema": "puls-flux-stiri/1",
+  "data": "2026-12-23",
+  "generat_la": "2026-12-23T10:33:00+02:00",
+  "sursa_flux": "Muse - flux zilnic local Targoviste/Dambovita",
   "stiri": [
     {
-      "categorie": "util",
-      "necesita_verificare": false,
-      "publicat_la": "2026-12-21",
-      "rezumat": "Luni, 21 decembrie, intre 08:00 si 16:00, apa potabila este intrerupta pe strada Padurii, in cartierul Priseaca, pentru lucrari de modernizare. La reluare, apa se foloseste pentru consum doar dupa limpezire si fierbere 10 minute.",
-      "sursa": "Gazeta Dambovitei",
-      "titlu": "Apa oprita azi pe strada Padurii, in cartierul Priseaca",
-      "url": "https://www.gazetadambovitei.ro/social/atentie-se-opreste-apa-in-cartier-priseaca/",
-      "zona": "Targoviste"
-    },
-    {
-      "categorie": "trafic",
-      "necesita_verificare": false,
-      "publicat_la": "2026-12-17",
-      "rezumat": "Luni, intre 09:30 si 10:45, si marti, intre 09:15 si 11:00, circulatia este restrictionata in zona centrala, pe Bulevardul Libertatii, pentru ceremonia de comemorare a Revolutiei din 1989, din Piata Mihai Viteazul.",
-      "sursa": "Observ News",
-      "titlu": "Restrictii de circulatie in centru, luni si marti",
-      "url": "https://www.observnews.ro/targoviste-se-pregateste-sa-comemoreze-36-de-ani-de-la-revolutia-din-decembrie-1989-ceremonie-militara-si-religioasa-in-piata-mihai-viteazul-atentie-soferi-vor-fi-restrictii-de-circulatie/",
-      "zona": "Targoviste"
-    },
-    {
-      "categorie": "meteo",
-      "necesita_verificare": false,
-      "publicat_la": "2026-12-21",
-      "rezumat": "Luni, la Targoviste, maxima ajunge la 14 grade, cu cer variabil si perioade insorite dimineata. Spre seara se innoreaza, iar ploile sunt asteptate mai ales in cursul noptii.",
-      "sursa": "Gazeta Dambovitei",
-      "titlu": "Vreme calda pentru decembrie: 14 grade azi la Targoviste",
-      "url": "https://www.gazetadambovitei.ro/meteo/vreme-mai-calda-decat-normalul-perioadei-la-inceput-de-saptamana-in-dambovita-ploile-sunt-asteptate-in-cursul-noptii/",
-      "zona": "Targoviste"
-    },
-    {
+      "titlu": "Consiliul Local Targoviste se reuneste azi, de la ora 14:00",
+      "rezumat": "Miercuri, 23 decembrie, de la ora 14:00, Consiliul Local Municipal Targoviste se reuneste in sedinta ordinara. Pe ordinea de zi sunt masuri fiscal-bugetare, ajutoare sociale pentru 2027 si autorizatii locale pentru jocuri de noroc.",
+      "zona": "Targoviste",
       "categorie": "administratie",
-      "necesita_verificare": false,
-      "publicat_la": "2026-12-18",
-      "rezumat": "Consiliul Local Municipal Targoviste se reuneste miercuri, 23 decembrie, de la ora 14:00. Pe ordinea de zi sunt masuri fiscal-bugetare, ajutoare sociale pentru 2027 si autorizatii locale pentru jocuri de noroc.",
       "sursa": "dambovitapesurse.ro",
-      "titlu": "Consiliul Local Targoviste se reuneste miercuri, 23 decembrie",
       "url": "https://dambovitapesurse.ro/ordinea-de-zi-a-sedintei-ordinare-a-clm-targoviste-din-data-de-23-decembrie-2026/",
-      "zona": "Targoviste"
+      "publicat_la": "2026-12-18",
+      "necesita_verificare": false
     },
     {
+      "titlu": "Vreme partial noroasa azi la Targoviste, maxima de 12 grade",
+      "rezumat": "Miercuri, la Targoviste, vremea este partial noroasa, cu temperaturi intre -1 si 12 grade. Dimineata la ora 06:00 s-au inregistrat 3,7 grade, potrivit Administratiei Nationale de Meteorologie. Atentie la polei pe poduri.",
+      "zona": "Targoviste",
+      "categorie": "meteo",
+      "sursa": "Dambovita Expres",
+      "url": "https://dambovitaexpress.ro/local/vremea-in-targoviste-2026-12-23",
+      "publicat_la": "2026-12-23",
+      "necesita_verificare": false
+    },
+    {
+      "titlu": "Bilantul investitiilor judetene 2026: UPU modernizata, proiect pentru Spitalul de Pediatrie",
+      "rezumat": "Consiliul Judetean a prezentat bilantul investitiilor din 2026. UPU si Sectia de Tratamente Recuperatorii au fost modernizate si redeschise, iar proiectul viitorului Spital de Pediatrie Targoviste, de 325 de milioane de lei, a fost depus pentru finantare.",
+      "zona": "Targoviste",
       "categorie": "administratie",
-      "necesita_verificare": false,
-      "publicat_la": "2026-12-19",
-      "rezumat": "Lucrarile de punere in siguranta a Barajului Pucioasa au fost receptionate. Investitia, finantata european si de la bugetul de stat, protejeaza de inundatii circa 170.000 de oameni din bazinul Ialomitei.",
-      "sursa": "Muntenia Online",
-      "titlu": "Barajul Pucioasa, pus in siguranta: receptia lucrarilor",
-      "url": "https://www.munteniaonline.ro/corneliu-stefan-despre-receptia-lucrarilor-la-barajul-pucioasa-este-prima-investitie-de-acest-fel-finalizata-in-romania-chiar-aici-in-dambovita/",
-      "zona": "imprejurimi"
+      "sursa": "Observ News",
+      "url": "https://www.observnews.ro/bilantul-investitiilor-din-dambovita-in-2026-drumuri-spitale-infrastructura-si-proiecte-de-sute-de-milioane-de-lei-ce-lucrari-au-fost-finalizate-si-ce-urmeaza/",
+      "publicat_la": "2026-12-23",
+      "necesita_verificare": false
+    },
+    {
+      "titlu": "Programul muzeelor de sarbatori: Curtea Domneasca deschisa din 25 decembrie",
+      "rezumat": "Ansamblul Curtea Domneasca va fi deschis intre 25 decembrie si 3 ianuarie, de la 09:00 la 17:00, ultimul bilet la 16:30. Celelalte muzee din oras sunt inchise pe 25 decembrie si 1 ianuarie.",
+      "zona": "Targoviste",
+      "categorie": "util",
+      "sursa": "dambovitapesurse.ro",
+      "url": "https://dambovitapesurse.ro/programul-muzeelor-din-cadrul-complexului-national-muzeal-curtea-domneasca-targoviste-in-perioada-25-decembrie-2026-3-ianuarie-2027/",
+      "publicat_la": "2026-12-22",
+      "necesita_verificare": false
+    },
+    {
+      "titlu": "Accident la Dragomiresti: doi politisti raniti, autospeciala implicata",
+      "rezumat": "Marti, 22 decembrie, in jurul orei 16:10, pe DN 72A, in Dragomiresti, trei autoturisme si o autospeciala de politie s-au ciocnit fata-spate. Doi politisti au fost raniti si transportati la spital; alcoolemiile au fost negative.",
+      "zona": "imprejurimi",
+      "categorie": "trafic",
+      "sursa": "Dambovita365 (IPJ si ISU Dambovita)",
+      "url": "https://dambovita365.ro/2026/12/comuna-dragomiresti-accident-pe-dn-72-cu-trei-autoturisme-si-o-autospeciala-de-politie/",
+      "publicat_la": "2026-12-22",
+      "necesita_verificare": false
     }
   ],
-  "sursa_flux": "Muse - flux zilnic local Targoviste/Dambovita",
-  "text_facebook": "Luni la Targoviste: apa oprita in Priseaca, pe strada Padurii, intre 08:00 si 16:00, restrictii de circulatie in centru intre 09:30 si 10:45 si o zi calda pentru decembrie, cu 14 grade. Voi cum incepeti saptamana? PULS FM 94,7 - va place si se simte!"
+  "buletin_radio": "Stirile locale PULS FM. Azi, de la ora 14, Consiliul Local Targoviste se reuneste in sedinta ordinara, cu masuri fiscal-bugetare si ajutoare sociale pentru 2027 pe ordinea de zi. Vremea e partial noroasa, cu maxima de 12 grade; atentie dimineata la polei pe poduri. Consiliul Judetean a prezentat bilantul investitiilor din 2026: UPU modernizata si redeschisa, iar proiectul Spitalului de Pediatrie Targoviste a fost depus pentru finantare. Curtea Domneasca va fi deschisa de sarbatori, din 25 decembrie pana pe 3 ianuarie, intre 9 si 17. Iar la Dragomiresti, ieri dupa-amiaza, trei masini si o autospeciala de politie s-au ciocnit pe DN 72A; doi politisti au ajuns la spital.",
+  "text_facebook": "Miercuri la Targoviste: Consiliul Local se reuneste azi, de la ora 14:00. Vreme partial noroasa, maxima de 12 grade, cu atentie la polei dimineata. De sarbatori, Curtea Domneasca e deschisa din 25 decembrie pana pe 3 ianuarie, intre 09:00 si 17:00. PULS FM 94,7 - va place si se simte!"
 }
